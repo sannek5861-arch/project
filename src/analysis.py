@@ -45,7 +45,7 @@ def compare_two_groups(records, group_field, value_field, group_a, group_b):
     avg_b = sum(vals_b) / len(vals_b) if vals_b else 0.0
     return avg_a, avg_b
 
-    def run_numpy_block(records):
+def run_numpy_block(records):
     prices = np.array([r["price"] for r in records], dtype=float)
     powers = np.array([r["horsepower"] for r in records], dtype=float)
 
